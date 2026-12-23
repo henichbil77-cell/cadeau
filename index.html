@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ar-TN" translate="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hdiya liiik ta nawarti🌹</title>
+    <style>
+        body{
+            font-family:Tahoma;
+            background: #ffe4ec;
+            color: #8a1c4a;
+            text-align: center;
+            padding: 60px 20px;
+        }
+        button{
+            background: #e0457b;
+            color: white;
+            border: none;
+            padding: 14px 30px;
+            border-radius: 25px;
+            font-size: 18px;
+        }
+        #msg{
+            font-size: 22px;
+            margin-top: 30px;
+        }
+        .heart{
+            position: fixed;
+            top: -30px;
+            animation: fall 4s linear forwards;
+            pointer-events: none;
+        }
+        @keyframes fall{to{
+            transform: translateY(100vh) rotate(360deg);
+        }}
+    </style>
+</head>
+<body>
+    <p id="days"></p>
+    <audio id="song" src="song.mp3.m4a" loop></audio>
+    <h1> 3ndi 7aja lik ya 3omri 🎁</h1>
+    <button onclick="ouvrir()">7el lcadeau </button>
+    <p id="msg"></p>
+<script>
+    function ouvrir(){
+        document.getElementById("msg").innerHTML="3matlk lhdiya hadhi lik s7i7 mahich 7aja waw ama nchallah nosel njiblk 7aja kima ttmaneha ett 7biit n9olk ili bl7a9 n7med rabi ili howa jabk liya w makontch mtsawer ili mch fi mo5i sar w t3araft 3lik w mch nkamel m3ak 7yati lkolha 7abbit n9olk ili ana n7ebk w nmoot 3lik w mosta7il nsalem w kan wsolt w 5ammat hkk nchallah rabi yhzni w rabi yf4lk liya w leee y7remni mnk ya mryti l8alya w om s8ari most9balan🩷💕💞💗💖😍    I LOVE YOU AMOUNTI🫶🏻 ";
+        document.getElementById("song").play();
+
+    }
+</script>
+<script>
+    const start=new Date("2026-09-10T08:00:00");
+    const n=Math.floor((new Date()-start)/86400000);
+    document.getElementById("days").innerHTML="3ndna" +n+ "youm m3a b3a4na🥰";
+    setInterval(function(){
+        const h=document.createElement("div");
+        h.className="heart";
+        h.textContent="🩷";
+        h.style.left=Math.random()*95+"vw";
+        h.style.fontSize=15+Math.random()*25+"px";
+        document.body.appendChild(h);
+        setTimeout(()=>h.remove(),4000);
+    },300)
+</script>
+</body>
+</html>
